@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Aurya Sport — moda fitness para acompanhar o seu ritmo." />
+  <title>Aurya Sport | Vista sua força</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <div class="announcement">FRETE GRÁTIS para compras acima de R$ 299 <span>•</span> sua melhor versão começa agora</div>
+
+  <header class="header">
+    <a class="logo" href="#inicio" aria-label="Aurya Sport, página inicial">AURYA <em>SPORT</em></a>
+    <button class="menu-button" id="menuButton" aria-label="Abrir menu">☰</button>
+    <nav id="mainNav">
+      <a href="#colecao">Coleção</a><a href="#categorias">Categorias</a><a href="#comunidade">Comunidade</a><a href="#venda">Área do dono</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-button" id="searchButton" aria-label="Buscar produtos">⌕</button>
+      <button class="cart-button" id="cartButton" aria-label="Abrir sacola">Sacola <span id="cartCount">0</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <p class="eyebrow">COLEÇÃO MOVIMENTO 2026</p>
+        <h1>Vista sua<br /><i>força.</i></h1>
+        <p>Peças que acompanham cada passo, pausa e conquista. Feitas para você se sentir imparável.</p>
+        <a class="button button-dark" href="#colecao">Explorar coleção <span>→</span></a>
+      </div>
+      <div class="hero-image"><div class="hero-tag">MOVIMENTE-SE<br />COM PROPÓSITO</div></div>
+      <p class="hero-side">AURYA SPORT <span>—</span> ESSÊNCIA EM MOVIMENTO</p>
+    </section>
+
+    <section class="benefits">
+      <div><b>↗</b><span>Entrega para<br />todo o Brasil</span></div>
+      <div><b>◌</b><span>Troca fácil em<br />até 30 dias</span></div>
+      <div><b>♡</b><span>Conforto que<br />abraça você</span></div>
+      <div><b>✦</b><span>Comunidade<br />Aurya</span></div>
+    </section>
+
+    <section class="section categories" id="categorias">
+      <div class="section-head"><p class="eyebrow">ENCONTRE SEU RITMO</p><h2>Feito para se mover<br /><i>do seu jeito.</i></h2></div>
+      <div class="category-grid">
+        <a href="#colecao" class="category-card cat-short" data-filter="short"><span>Shorts</span><small>VER PEÇAS →</small></a>
+        <a href="#colecao" class="category-card cat-calca" data-filter="calça"><span>Calças</span><small>VER PEÇAS →</small></a>
+        <a href="#colecao" class="category-card cat-blusa" data-filter="blusa"><span>Blusas</span><small>VER PEÇAS →</small></a>
+        <a href="#colecao" class="category-card cat-top" data-filter="top"><span>Tops</span><small>VER PEÇAS →</small></a>
+      </div>
+    </section>
+
+    <section class="section products" id="colecao">
+      <div class="product-heading"><div><p class="eyebrow">ESCOLHAS DA SEMANA</p><h2>Seu novo<br /><i>essencial.</i></h2></div><button class="text-button" id="showAll">Ver todos os produtos →</button></div>
+      <div class="filter-bar" aria-label="Filtros de produtos">
+        <button class="filter active" data-filter="todos">Todos</button><button class="filter" data-filter="short">Shorts</button><button class="filter" data-filter="calça">Calças</button><button class="filter" data-filter="blusa">Blusas</button><button class="filter" data-filter="top">Tops</button>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="manifesto">
+      <p class="eyebrow">NÃO É SÓ ROUPA FITNESS</p>
+      <h2>É o que acontece<br />quando você acredita<br /><i>em si mesma.</i></h2>
+      <a href="#comunidade" class="button button-light">Conheça a Aurya <span>→</span></a>
+    </section>
+
+    <section class="community section" id="comunidade">
+      <div class="community-photo"></div>
+      <div class="community-copy"><p class="eyebrow">#SOUAURYA</p><h2>Seu ritmo.<br /><i>Sua história.</i></h2><p>Uma comunidade que celebra o movimento em todas as suas formas. Compartilhe sua jornada e inspire outras mulheres a fazerem o mesmo.</p><a href="#venda" class="text-button">Fazer parte da comunidade →</a></div>
+    </section>
+
+    <section class="sell-section" id="venda">
+      <div><p class="eyebrow">GESTÃO DA LOJA</p><h2>Sua curadoria,<br /><i>sua Aurya.</i></h2><p>A seleção da Aurya Sport é exclusiva da marca. Acesse o painel do proprietário para cadastrar novidades ou retirar peças da vitrine.</p></div>
+      <div class="owner-access" id="ownerAccess">
+        <p class="owner-title">Área exclusiva do proprietário</p>
+        <form id="loginForm" class="login-form"><label>Senha de acesso<input required type="password" id="ownerPassword" placeholder="Digite sua senha" /></label><button class="button button-dark" type="submit">Entrar no painel <span>→</span></button><p class="form-note" id="loginMessage"></p></form>
+      </div>
+      <form id="sellerForm" class="seller-form" hidden>
+        <div class="owner-panel-head"><p class="owner-title">Painel do proprietário</p><button type="button" class="logout-button" id="logoutButton">Sair</button></div>
+        <div class="form-row"><label>Seu nome<input required name="name" placeholder="Como podemos te chamar?" /></label><label>E-mail<input required type="email" name="email" placeholder="voce@email.com" /></label></div>
+        <div class="form-row"><label>Nome do produto<input required name="product" placeholder="Ex.: Top Energia" /></label><label>Categoria<select required name="category"><option value="">Selecione</option><option value="short">Short</option><option value="calça">Calça</option><option value="blusa">Blusa</option><option value="top">Top</option></select></label></div>
+        <div class="form-row"><label>Preço (R$)<input required type="number" min="1" step="0.01" name="price" placeholder="0,00" /></label><label>Link da foto (opcional)<input name="image" type="url" placeholder="https://..." /></label></div>
+        <button class="button button-dark" type="submit">Cadastrar mercadoria <span>→</span></button>
+        <p class="form-note" id="formMessage">Você poderá apagar itens diretamente na vitrine enquanto estiver conectado.</p>
+      </form>
+    </section>
+
+    <section class="newsletter"><div><p class="eyebrow">UM RESPIRO NA SUA CAIXA DE ENTRADA</p><h2>Receba força<br /><i>em forma de novidade.</i></h2></div><form id="newsletterForm"><input type="email" required placeholder="Seu melhor e-mail" /><button aria-label="Assinar newsletter">→</button></form></section>
+  </main>
+
+  <footer><a class="logo" href="#inicio">AURYA <em>SPORT</em></a><p>© 2026 Aurya Sport. Vista sua força.</p><div><a href="#">Instagram</a><a href="#">TikTok</a><a href="#">Pinterest</a></div></footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-panel" id="cartPanel" aria-label="Sua sacola">
+    <div class="cart-head"><h2>Sua sacola</h2><button id="closeCart" aria-label="Fechar">×</button></div>
+    <div id="cartItems" class="cart-items"><p class="empty-cart">Sua sacola está esperando por você.</p></div>
+    <div class="cart-footer"><div><span>Subtotal</span><strong id="cartTotal">R$ 0,00</strong></div><button id="checkoutButton" class="button button-dark">Ir para pagamento <span>→</span></button></div>
+  </aside>
+
+  <dialog id="checkoutDialog"><button class="dialog-close" id="closeCheckout">×</button><p class="eyebrow">CHECKOUT SEGURO</p><h2>Como prefere pagar?</h2><p class="checkout-total">Total: <strong id="checkoutTotal">R$ 0,00</strong></p><div class="payment-options"><button data-payment="PIX">◈ <span>PIX</span><small>Aprovação imediata</small></button><button data-payment="Cartão">▣ <span>Cartão</span><small>Até 6x sem juros</small></button><button data-payment="Boleto">▤ <span>Boleto</span><small>Vencimento em 3 dias</small></button></div><p id="paymentMessage"></p></dialog>
+  <div class="toast" id="toast"></div>
+  <script src="../js/script.js"></script>
+</body>
+</html>
